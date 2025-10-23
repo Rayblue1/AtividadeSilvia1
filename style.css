@@ -1,0 +1,268 @@
+/* style.css - contraste aprimorado e nova decoração */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Baloo 2', cursive;
+}
+
+body {
+  background-color: #fffdf5;
+  color: #1b1b1b;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  border-bottom: 4px solid #1b1b1b;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+header .logo img {
+  height: 50px;
+}
+
+header h1 {
+  font-size: 26px;
+  color: #1b1b1b;
+}
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+header nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #1b1b1b;
+  font-weight: 600;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+header nav a:hover,
+header nav a:focus {
+  transform: scale(1.1);
+  outline: 3px solid #ff6f61;
+  outline-offset: 3px;
+}
+
+header nav .btn-admin {
+  background-color: #ff6f61;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+/* Banner */
+.banner {
+  background: url("images/banner.jpg") center/cover no-repeat;
+  color: #1b1b1b;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.banner h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 18px;
+}
+
+.banner .btn {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.banner .btn:hover,
+.banner .btn:focus {
+  background-color: #0097a7;
+  outline: 3px solid #1b1b1b;
+  outline-offset: 3px;
+}
+
+/* Trilhas */
+.trilhas {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.trilhas h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #1b1b1b;
+}
+
+.sub-text {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+/* Cards de Árvores */
+.arvores-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.arvore-card {
+  background-color: #fef3c7;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.arvore-card:hover,
+.arvore-card:focus {
+  transform: scale(1.05) rotate(-1deg);
+  outline: 3px solid #ff6f61;
+  outline-offset: 3px;
+}
+
+.arvore-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.arvore-card h3 {
+  margin: 12px 0;
+  color: #1b1b1b;
+  font-size: 20px;
+}
+
+.arvore-card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.arvore-card a {
+  background-color: #4caf50;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.arvore-card a:hover,
+.arvore-card a:focus {
+  background-color: #388e3c;
+  outline: 3px solid #ff6f61;
+  outline-offset: 3px;
+}
+
+/* Formulário Admin */
+.admin-section {
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+  background-color: #fef3c7;
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.admin-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #1b1b1b;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #1b1b1b;
+}
+
+form input,
+form textarea,
+form button {
+  margin-bottom: 15px;
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #00bcd4;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover,
+form button:focus {
+  background-color: #0097a7;
+  outline: 3px solid #1b1b1b;
+  outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  color: #1b1b1b;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-weight: bold;
+}
+
+/* Acessibilidade: foco visível */
+:focus {
+  outline: 3px solid #ff6f61;
+  outline-offset: 3px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .arvores-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parque Lagoa do Guapé</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Fonte divertida -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&display=swap" rel="stylesheet" />
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-storage-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header role="banner">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo do Parque Lagoa do Guapé" />
+            <h1>Parque Lagoa do Guapé</h1>
+        </div>
+        <nav aria-label="Menu principal">
+            <a href="#home" accesskey="1">🌱 Início</a>
+            <a href="#trilhas" accesskey="2">🌳 Árvores</a>
+            <a href="#quiz" accesskey="3">🎮 Quiz</a>
+            <a href="#contato" accesskey="4">📩 Contato</a>
+            <a href="admin.html" class="btn-admin" accesskey="a">🔑 Admin</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="banner" tabindex="0" aria-labelledby="home-title" aria-describedby="home-desc">
+            <h2 id="home-title">Bem-vindo ao Parque Municipal Luiz Balboni 🌿</h2>
+            <p id="home-desc">
+                Descubra as maravilhas da <strong>Mata Atlântica</strong> com histórias, imagens e curiosidades sobre as árvores do nosso parque!
+            </p>
+            <a href="#trilhas" class="btn" aria-label="Explorar a seção Árvores">🌳 Explorar Árvores</a>
+        </section>
+
+        <section id="trilhas" class="trilhas" tabindex="0" aria-labelledby="trilhas-title" aria-describedby="trilhas-desc">
+            <h2 id="trilhas-title">🌱 Conheça as Espécies</h2>
+            <p id="trilhas-desc" class="sub-text">Clique nas árvores para ver sua descrição e acessar o QR Code!</p>
+            <div class="arvores-container" id="arvoresContainer" role="list">
+                <!-- Itens carregados dinamicamente como role="listitem" -->
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>🌍 Parque Lagoa do Guapé &copy; 2025 - Educação Ambiental Infantil</p>
+    </footer>
+</body>
+</html>

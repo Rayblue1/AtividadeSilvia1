@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Parque Lagoa do Guapé</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="firebase-config.js"></script>
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Área do Administrador</h1>
+  </header>
+
+  <main>
+    <section class="admin-section">
+      <h2 id="form-title">Cadastrar Árvore</h2>
+      <form id="formArvore" aria-labelledby="form-title">
+        <label for="nome">Nome da Árvore</label>
+        <input type="text" id="nome" name="nome" placeholder="Ex: Ipê Amarelo" required aria-required="true" />
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" name="descricao" placeholder="Breve descrição da árvore" required aria-required="true"></textarea>
+
+        <label for="imagem">URL da Imagem</label>
+        <input type="url" id="imagem" name="imagem" placeholder="https://exemplo.com/imagem.jpg" required aria-required="true" />
+
+        <label for="qrcode">URL do QR Code</label>
+        <input type="url" id="qrcode" name="qrcode" placeholder="https://exemplo.com/qrcode.png" required aria-required="true" />
+
+        <button type="submit" aria-label="Cadastrar árvore">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
